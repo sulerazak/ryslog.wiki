@@ -32,6 +32,7 @@ Add your SMTP server credentials:
 _[smtp.your-email-provider.com]:587 your-email@example.com:your-email-password_
 
 Save and close the file, then secure it:
+
 _sudo chmod 600 /etc/postfix/sasl_passwd_
 _sudo postmap /etc/postfix/sasl_passwd_
 Restart Postfix
