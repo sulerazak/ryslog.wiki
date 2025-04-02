@@ -15,6 +15,14 @@ _smtp_sasl_password_maps = hash:/etc/postfix/sasl_passwd_
 _smtp_tls_CAfile = /etc/ssl/certs/ca-certificates.crt_
 Replace your_domain.com with your actual domain and smtp.your-email-provider.com with your SMTP server
 
+To force outgoing emails to use a preferred email, add this to /etc/postfix/main.cf
+_smtp_generic_maps = hash:/etc/postfix/generic_
+
+Then, create the file /etc/postfix/generic
+_servergeneratedemailaddress  yourpreferredemailaddress_ ,eg sysadm@rmonitor  noc@123.com
+Save and run:
+_sudo postmap /etc/postfix/generic_
+
 Set Up SASL Password
 Create the SASL password file
 _sudo nano /etc/postfix/sasl_passwd_
