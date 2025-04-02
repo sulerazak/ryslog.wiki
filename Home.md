@@ -25,3 +25,6 @@ ufw allow 514/tcp
 ufw allwo 514/udp
 
 Use telnet {IP} to verify if port reachable
+
+# Monitor Logs
+tail -f /var/log/syslog
